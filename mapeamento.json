@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-16T18:10:40.857Z",
+ "atualizadoEm": "2026-12-16T18:10:49.397Z",
  "data": "2026-12-16",
  "autor": "",
  "itens": [
@@ -505,6 +505,13 @@
    "molde": "Casco",
    "processo": "Desmolde",
    "efetivo": 2
+  },
+  {
+   "id": "nkvqgq4vqt",
+   "codigo": "",
+   "molde": "Casco",
+   "processo": "",
+   "efetivo": ""
   }
  ]
 }
