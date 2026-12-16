@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-16T18:08:01.345Z",
+ "atualizadoEm": "2026-12-16T18:08:02.817Z",
  "data": "2026-12-16",
  "autor": "",
  "itens": [
@@ -497,7 +497,7 @@
    "codigo": "C06",
    "molde": "Casco",
    "processo": "Desmolde",
-   "efetivo": ""
+   "efetivo": 2
   }
  ]
 }
