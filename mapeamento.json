@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-16T18:10:57.565Z",
+ "atualizadoEm": "2026-12-16T18:11:06.009Z",
  "data": "2026-12-16",
  "autor": "",
  "itens": [
@@ -88,7 +88,7 @@
    "id": "7esbhu4r2s",
    "codigo": "V06",
    "molde": "Convés",
-   "processo": "Desmolde",
+   "processo": "Laminação Sede",
    "efetivo": 2,
    "horas": null
   },
