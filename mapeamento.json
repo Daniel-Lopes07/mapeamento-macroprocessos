@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-16T18:10:13.083Z",
+ "atualizadoEm": "2026-12-16T18:10:23.593Z",
  "data": "2026-12-16",
  "autor": "",
  "itens": [
@@ -496,7 +496,7 @@
    "id": "mekjzc0wqh",
    "codigo": "C06",
    "molde": "Casco",
-   "processo": "Desmolde",
+   "processo": "Laminação Contra-casco",
    "efetivo": 2
   },
   {
