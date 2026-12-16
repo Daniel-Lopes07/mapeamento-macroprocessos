@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-16T16:48:56.920Z",
+ "atualizadoEm": "2026-12-16T18:07:44.057Z",
  "data": "2026-12-16",
  "autor": "",
  "itens": [
@@ -491,6 +491,13 @@
    "processo": "Desmolde",
    "efetivo": 2,
    "horas": null
+  },
+  {
+   "id": "mekjzc0wqh",
+   "codigo": "",
+   "molde": "Interno do banheiro",
+   "processo": "",
+   "efetivo": ""
   }
  ]
 }
