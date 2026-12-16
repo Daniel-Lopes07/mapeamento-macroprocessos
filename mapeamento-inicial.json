@@ -1,0 +1,496 @@
+{
+ "versao": 1,
+ "atualizadoEm": "2026-12-16T16:48:56.920Z",
+ "data": "2026-12-16",
+ "autor": "",
+ "itens": [
+  {
+   "id": "9yf7oe4r2s",
+   "codigo": "C01",
+   "molde": "Casco",
+   "processo": "Pintura",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "94dke44r2s",
+   "codigo": "C02",
+   "molde": "Casco",
+   "processo": "Skin-coat",
+   "efetivo": 3,
+   "horas": null
+  },
+  {
+   "id": "nru34y4r2s",
+   "codigo": "C03",
+   "molde": "Casco",
+   "processo": "Preparação da infusão",
+   "efetivo": 3,
+   "horas": null
+  },
+  {
+   "id": "dm51by4r2s",
+   "codigo": "C04",
+   "molde": "Casco",
+   "processo": "Infusão",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "s2e6h34r2s",
+   "codigo": "C05",
+   "molde": "Casco",
+   "processo": "Retirada material infusão",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "t7qfim4r2s",
+   "codigo": "V01",
+   "molde": "Convés",
+   "processo": "Pintura",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "9c27ub4r2s",
+   "codigo": "V02",
+   "molde": "Convés",
+   "processo": "Skin Coat",
+   "efetivo": 3,
+   "horas": null
+  },
+  {
+   "id": "5651r04r2s",
+   "codigo": "V03",
+   "molde": "Convés",
+   "processo": "Laminação média",
+   "efetivo": 3,
+   "horas": null
+  },
+  {
+   "id": "wn7rpo4r2s",
+   "codigo": "V04",
+   "molde": "Convés",
+   "processo": "Laminação PET/reforços",
+   "efetivo": 3,
+   "horas": null
+  },
+  {
+   "id": "6zh1e94r2s",
+   "codigo": "V05",
+   "molde": "Convés",
+   "processo": "Laminação final",
+   "efetivo": 3,
+   "horas": null
+  },
+  {
+   "id": "7esbhu4r2s",
+   "codigo": "V06",
+   "molde": "Convés",
+   "processo": "Desmolde",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "2f8yi34r2s",
+   "codigo": "S01",
+   "molde": "Sede",
+   "processo": "Pintura",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "8q77ve4r2s",
+   "codigo": "S02",
+   "molde": "Sede",
+   "processo": "Skin Coat",
+   "efetivo": 3,
+   "horas": null
+  },
+  {
+   "id": "by6vdw4r2s",
+   "codigo": "S03",
+   "molde": "Sede",
+   "processo": "Laminação média",
+   "efetivo": 3,
+   "horas": null
+  },
+  {
+   "id": "2r3rh74r2s",
+   "codigo": "S04",
+   "molde": "Sede",
+   "processo": "Laminação final",
+   "efetivo": 3,
+   "horas": null
+  },
+  {
+   "id": "2dc7fu4r2s",
+   "codigo": "S05",
+   "molde": "Sede",
+   "processo": "Desmolde",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "1lfo524r2s",
+   "codigo": "L01",
+   "molde": "Contra-casco",
+   "processo": "Pintura",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "gvm8tq4r2s",
+   "codigo": "L02",
+   "molde": "Contra-casco",
+   "processo": "Skin Coat",
+   "efetivo": 3,
+   "horas": null
+  },
+  {
+   "id": "hv3xi94r2s",
+   "codigo": "L03",
+   "molde": "Contra-casco",
+   "processo": "Laminação média",
+   "efetivo": 3,
+   "horas": null
+  },
+  {
+   "id": "qhof1r4r2s",
+   "codigo": "L04",
+   "molde": "Contra-casco",
+   "processo": "Laminação final",
+   "efetivo": 3,
+   "horas": null
+  },
+  {
+   "id": "f6yuhq4r2s",
+   "codigo": "P01",
+   "molde": "Painel",
+   "processo": "Pintura",
+   "efetivo": 1,
+   "horas": null
+  },
+  {
+   "id": "eob46i4r2s",
+   "codigo": "P02",
+   "molde": "Painel",
+   "processo": "Skin Coat",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "t31d5g4r2s",
+   "codigo": "P03",
+   "molde": "Painel",
+   "processo": "Laminação final",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "m4xocr4r2s",
+   "codigo": "P04",
+   "molde": "Painel",
+   "processo": "Desmolde",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "0hczin4r2s",
+   "codigo": "B01",
+   "molde": "Banco",
+   "processo": "Pintura",
+   "efetivo": 1,
+   "horas": null
+  },
+  {
+   "id": "5hz0va4r2s",
+   "codigo": "B02",
+   "molde": "Banco",
+   "processo": "Skin Coat",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "eql0um4r2s",
+   "codigo": "B03",
+   "molde": "Banco",
+   "processo": "Laminação final",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "kv45hq4r2s",
+   "codigo": "B04",
+   "molde": "Banco",
+   "processo": "Desmolde",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "37xggi4r2s",
+   "codigo": "PF01",
+   "molde": "Plataformas",
+   "processo": "Pintura",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "u42w9b4r2s",
+   "codigo": "PF02",
+   "molde": "Plataformas",
+   "processo": "Skin Coat",
+   "efetivo": 3,
+   "horas": null
+  },
+  {
+   "id": "r2a2ih4r2s",
+   "codigo": "PF03",
+   "molde": "Plataformas",
+   "processo": "Laminação média",
+   "efetivo": 3,
+   "horas": null
+  },
+  {
+   "id": "ax98u74r2s",
+   "codigo": "PF04",
+   "molde": "Plataformas",
+   "processo": "Laminação final",
+   "efetivo": 3,
+   "horas": null
+  },
+  {
+   "id": "p0oq4k4r2s",
+   "codigo": "PF05",
+   "molde": "Plataformas",
+   "processo": "Desmolde",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "dsm5d84r2s",
+   "codigo": "TA01",
+   "molde": "Tampas",
+   "processo": "Pintura",
+   "efetivo": 1,
+   "horas": null
+  },
+  {
+   "id": "lm0ef74r2s",
+   "codigo": "TA02",
+   "molde": "Tampas",
+   "processo": "Skin Coat",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "yeg4ys4r2s",
+   "codigo": "TA03",
+   "molde": "Tampas",
+   "processo": "Laminação final",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "exafdg4r2s",
+   "codigo": "TA04",
+   "molde": "Tampas",
+   "processo": "Desmolde",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "xa8jrf4r2s",
+   "codigo": "EN01",
+   "molde": "Encostos",
+   "processo": "Pintura",
+   "efetivo": 1,
+   "horas": null
+  },
+  {
+   "id": "9va1664r2s",
+   "codigo": "EN02",
+   "molde": "Encostos",
+   "processo": "Skin Coat",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "65wwib4r2s",
+   "codigo": "EN03",
+   "molde": "Encostos",
+   "processo": "Laminação final",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "5fzjwf4r2s",
+   "codigo": "EN04",
+   "molde": "Encostos",
+   "processo": "Desmolde",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "0eqd5v4r2s",
+   "codigo": "AS01",
+   "molde": "Assentos",
+   "processo": "Pintura",
+   "efetivo": 1,
+   "horas": null
+  },
+  {
+   "id": "rzfrs84r2s",
+   "codigo": "AS02",
+   "molde": "Assentos",
+   "processo": "Skin Coat",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "3cxj7a4r2s",
+   "codigo": "AS03",
+   "molde": "Assentos",
+   "processo": "Laminação final",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "9vh8h24r2s",
+   "codigo": "AS04",
+   "molde": "Assentos",
+   "processo": "Desmolde",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "is2yur4r2s",
+   "codigo": "ME01",
+   "molde": "Mesas",
+   "processo": "Pintura",
+   "efetivo": 1,
+   "horas": null
+  },
+  {
+   "id": "xcosaq4r2s",
+   "codigo": "ME02",
+   "molde": "Mesas",
+   "processo": "Skin Coat",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "fkgndr4r2s",
+   "codigo": "ME03",
+   "molde": "Mesas",
+   "processo": "Laminação final",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "jesxf24r2s",
+   "codigo": "ME04",
+   "molde": "Mesas",
+   "processo": "Desmolde",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "jy04a74r2s",
+   "codigo": "DC01",
+   "molde": "Detalhe costado",
+   "processo": "Pintura",
+   "efetivo": 1,
+   "horas": null
+  },
+  {
+   "id": "c1q1kq4r2s",
+   "codigo": "DC02",
+   "molde": "Detalhe costado",
+   "processo": "Skin Coat",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "ja5t8m4r2s",
+   "codigo": "DC03",
+   "molde": "Detalhe costado",
+   "processo": "Laminação final",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "e5a85d4r2s",
+   "codigo": "DC04",
+   "molde": "Detalhe costado",
+   "processo": "Desmolde",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "54w7qf4r2s",
+   "codigo": "TB01",
+   "molde": "Tampa banco Rivali",
+   "processo": "Pintura",
+   "efetivo": 1,
+   "horas": null
+  },
+  {
+   "id": "ageeqn4r2s",
+   "codigo": "TB02",
+   "molde": "Tampa banco Rivali",
+   "processo": "Skin Coat",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "fb4s0q4r2s",
+   "codigo": "TB03",
+   "molde": "Tampa banco Rivali",
+   "processo": "Laminação final",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "uwunrx4r2s",
+   "codigo": "TB04",
+   "molde": "Tampa banco Rivali",
+   "processo": "Desmolde",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "kwm2ka4r2s",
+   "codigo": "IB01",
+   "molde": "Interno do banheiro",
+   "processo": "Pintura",
+   "efetivo": 1,
+   "horas": null
+  },
+  {
+   "id": "6m72tp4r2s",
+   "codigo": "IB02",
+   "molde": "Interno do banheiro",
+   "processo": "Skin Coat",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "u9b82s4r2s",
+   "codigo": "IB03",
+   "molde": "Interno do banheiro",
+   "processo": "Laminação final",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "e27lcx4r2s",
+   "codigo": "IB04",
+   "molde": "Interno do banheiro",
+   "processo": "Desmolde",
+   "efetivo": 2,
+   "horas": null
+  }
+ ]
+}
