@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-17T12:46:14.635Z",
+ "atualizadoEm": "2026-12-17T12:46:44.017Z",
  "data": "2026-12-16",
  "autor": "Daniel Madruga Bezerra Cavalcanti Lopes",
  "itens": [
@@ -104,7 +104,7 @@
    "id": "8q77ve4r2s",
    "codigo": "S02",
    "molde": "Sede",
-   "processo": "Skin Coat",
+   "processo": "Skin Coat(1X300 + 1X450)",
    "efetivo": 3,
    "horas": null
   },
