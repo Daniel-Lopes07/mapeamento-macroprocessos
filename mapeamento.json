@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-17T12:44:38.847Z",
+ "atualizadoEm": "2026-12-17T12:44:48.072Z",
  "data": "2026-12-16",
  "autor": "Daniel Madruga Bezerra Cavalcanti Lopes",
  "itens": [
@@ -24,7 +24,7 @@
    "id": "nru34y4r2s",
    "codigo": "C03",
    "molde": "Casco",
-   "processo": "Preparação da infusão",
+   "processo": "Preparação da infusão ",
    "efetivo": 3,
    "horas": null
   },
