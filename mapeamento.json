@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-17T12:45:35.928Z",
+ "atualizadoEm": "2026-12-17T12:45:51.971Z",
  "data": "2026-12-16",
  "autor": "Daniel Madruga Bezerra Cavalcanti Lopes",
  "itens": [
@@ -64,7 +64,7 @@
    "id": "5651r04r2s",
    "codigo": "V03",
    "molde": "Convés",
-   "processo": "Laminação média (450+806",
+   "processo": "Laminação média (450+806)",
    "efetivo": 3,
    "horas": null
   },
