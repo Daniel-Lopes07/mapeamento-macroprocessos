@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-17T12:01:49.366Z",
+ "atualizadoEm": "2026-12-17T12:01:55.022Z",
  "data": "2026-12-16",
  "autor": "Daniel Madruga Bezerra Cavalcanti Lopes",
  "itens": [
@@ -18,7 +18,7 @@
    "molde": "Casco",
    "processo": "Skin-coat",
    "efetivo": 3,
-   "horas": null
+   "horas": 120
   },
   {
    "id": "nru34y4r2s",
