@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-17T12:45:11.098Z",
+ "atualizadoEm": "2026-12-17T12:45:31.127Z",
  "data": "2026-12-16",
  "autor": "Daniel Madruga Bezerra Cavalcanti Lopes",
  "itens": [
@@ -56,7 +56,7 @@
    "id": "9c27ub4r2s",
    "codigo": "V02",
    "molde": "Convés",
-   "processo": "Skin Coat (2X450)",
+   "processo": "Skin Coat (1X300 + 1X450)",
    "efetivo": 3,
    "horas": null
   },
