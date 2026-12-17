@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-17T12:43:43.587Z",
+ "atualizadoEm": "2026-12-17T12:43:46.571Z",
  "data": "2026-12-16",
  "autor": "Daniel Madruga Bezerra Cavalcanti Lopes",
  "itens": [
@@ -33,7 +33,7 @@
    "codigo": "C04",
    "molde": "Casco",
    "processo": "Infusão",
-   "efetivo": "",
+   "efetivo": 3,
    "horas": null
   },
   {
@@ -41,7 +41,7 @@
    "codigo": "C05",
    "molde": "Casco",
    "processo": "Retirada material infusão",
-   "efetivo": "",
+   "efetivo": 2,
    "horas": null
   },
   {
