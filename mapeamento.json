@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-17T12:02:21.616Z",
+ "atualizadoEm": "2026-12-17T12:02:30.088Z",
  "data": "2026-12-16",
  "autor": "Daniel Madruga Bezerra Cavalcanti Lopes",
  "itens": [
@@ -9,7 +9,7 @@
    "codigo": "C01",
    "molde": "Casco",
    "processo": "Pintura",
-   "efetivo": 2,
+   "efetivo": "",
    "horas": null
   },
   {
@@ -17,7 +17,7 @@
    "codigo": "C02",
    "molde": "Casco",
    "processo": "Skin-coat",
-   "efetivo": 3,
+   "efetivo": "",
    "horas": null
   },
   {
@@ -25,7 +25,7 @@
    "codigo": "C03",
    "molde": "Casco",
    "processo": "Preparação da infusão",
-   "efetivo": 3,
+   "efetivo": "",
    "horas": null
   },
   {
@@ -33,7 +33,7 @@
    "codigo": "C04",
    "molde": "Casco",
    "processo": "Infusão",
-   "efetivo": 2,
+   "efetivo": "",
    "horas": null
   },
   {
@@ -41,7 +41,7 @@
    "codigo": "C05",
    "molde": "Casco",
    "processo": "Retirada material infusão",
-   "efetivo": 2,
+   "efetivo": "",
    "horas": null
   },
   {
@@ -497,7 +497,7 @@
    "codigo": "C06",
    "molde": "Casco",
    "processo": "Laminação Contra-casco",
-   "efetivo": 2,
+   "efetivo": "",
    "horas": null
   },
   {
@@ -505,7 +505,7 @@
    "codigo": "C07",
    "molde": "Casco",
    "processo": "Desmolde",
-   "efetivo": 2,
+   "efetivo": "",
    "horas": null
   },
   {
