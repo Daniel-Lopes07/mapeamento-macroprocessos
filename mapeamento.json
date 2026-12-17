@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-16T18:11:39.470Z",
+ "atualizadoEm": "2026-12-17T12:01:49.366Z",
  "data": "2026-12-16",
  "autor": "Daniel Madruga Bezerra Cavalcanti Lopes",
  "itens": [
@@ -10,7 +10,7 @@
    "molde": "Casco",
    "processo": "Pintura",
    "efetivo": 2,
-   "horas": null
+   "horas": 120
   },
   {
    "id": "94dke44r2s",
