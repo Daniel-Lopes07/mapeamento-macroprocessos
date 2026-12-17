@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-17T12:01:58.212Z",
+ "atualizadoEm": "2026-12-17T12:02:01.254Z",
  "data": "2026-12-16",
  "autor": "Daniel Madruga Bezerra Cavalcanti Lopes",
  "itens": [
@@ -42,7 +42,7 @@
    "molde": "Casco",
    "processo": "Retirada material infusão",
    "efetivo": 2,
-   "horas": null
+   "horas": 120
   },
   {
    "id": "t7qfim4r2s",
@@ -497,7 +497,8 @@
    "codigo": "C06",
    "molde": "Casco",
    "processo": "Laminação Contra-casco",
-   "efetivo": 2
+   "efetivo": 2,
+   "horas": 120
   },
   {
    "id": "8zjlwv2f79",
