@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-17T13:14:20.900Z",
+ "atualizadoEm": "2026-12-17T13:14:26.496Z",
  "data": "2026-12-16",
  "autor": "Daniel Madruga Bezerra Cavalcanti Lopes",
  "itens": [
@@ -502,7 +502,7 @@
   },
   {
    "id": "8zjlwv2f79",
-   "codigo": "C07",
+   "codigo": "C06",
    "molde": "Casco",
    "processo": "Desmolde",
    "efetivo": 2,
