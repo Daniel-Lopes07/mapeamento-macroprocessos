@@ -164,6 +164,7 @@ document.addEventListener('visibilitychange', async () => {
 
 // ---------- telas ----------
 function render() {
+  if (arraste) { renderAdiado = true; return; } // não redesenha no meio de um arraste
   const y = window.scrollY, a = document.activeElement;
   const foco = a && a.dataset ? a.dataset.k : null, sel = foco && 'selectionStart' in a ? [a.selectionStart, a.selectionEnd] : null;
   $('#app').innerHTML = !M ? telaRestrita() : podeEditar() ? telaEdicao() : telaLeitura();
@@ -195,16 +196,17 @@ function tabelaMapeamento() {
   const inp = (m, k, val, w, alinhar = 'left') => `<input type="text" data-k="${m.id}:${k}" style="width:${w}px;text-align:${alinhar}" value="${esc(val)}" onchange="A.macroCampo('${m.id}','${k}',this.value)">`;
   const vis = itens.filter(m => moldes.includes(m.molde));
   return `<div class="linha" style="margin-bottom:8px"><select class="fixo" style="width:auto" onchange="A.filtro(this.value)"><option value="">Todos os moldes (${todos.length})</option>${todos.map(x => `<option ${x === fm ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select>
-    <span class="muted">Digite o efetivo e as horas de cada processo. Horas aceitam 12 · 12,5 · 12h30.</span></div>
-    <div class="rolagem"><table class="tab"><tr><th>Código</th><th>Molde</th><th>Processo</th><th class="num">Efetivo</th><th class="num">Horas</th><th class="num">Homem-hora</th><th></th></tr>
-    ${moldes.map(mo => { const ms = itens.filter(m => m.molde === mo); return ms.map(m => `<tr>
+    <span class="muted">Digite o efetivo e as horas de cada processo. Horas aceitam 12 · 12,5 · 12h30. Arraste pela alça ${GRIP} para mudar a ordem: o código é renumerado na nova ordem.</span></div>
+    <div class="rolagem"><table class="tab"><tr><th></th><th>Código</th><th>Molde</th><th>Processo</th><th class="num">Efetivo</th><th class="num">Horas</th><th class="num">Homem-hora</th><th></th></tr>
+    ${moldes.map(mo => { const ms = itens.filter(m => m.molde === mo); return ms.map(m => `<tr data-id="${m.id}" data-molde="${esc(m.molde)}">
+        <td class="alca-td"><button type="button" class="alca" data-k="${m.id}:ordem" title="Arraste para mudar a ordem" aria-label="Mudar a ordem de ${esc(m.codigo || m.processo)}">${GRIP}</button></td>
         <td>${inp(m, 'codigo', m.codigo, 62)}</td><td>${inp(m, 'molde', m.molde, 110)}</td><td>${inp(m, 'processo', m.processo, 190)}</td>
         <td class="num">${inp(m, 'efetivo', m.efetivo ?? '', 54, 'right')}</td>
         <td class="num">${inp(m, 'horas', m.horas ? fmtHoras(m.horas) : '', 72, 'right')}</td>
         <td class="num">${h(hh(m))}</td>
         <td><button class="x" data-k="${m.id}:del" onclick="A.macroDel('${m.id}')">×</button></td></tr>`).join('')
-      + `<tr><td></td><td colspan="3" class="muted">Subtotal ${esc(mo)}</td><td class="num"><b>${h(soma(ms, m => m.horas))}</b></td><td class="num"><b>${h(soma(ms, hh))}</b></td><td></td></tr>`; }).join('')}
-    <tr><th colspan="4">Total${fm ? ' · ' + esc(fm) : ' da embarcação'}</th><th class="num">${h(soma(vis, m => m.horas)) || '0h'}</th><th class="num">${h(soma(vis, hh)) || '0h'}</th><th></th></tr></table></div>`;
+      + `<tr><td></td><td></td><td colspan="3" class="muted">Subtotal ${esc(mo)}</td><td class="num"><b>${h(soma(ms, m => m.horas))}</b></td><td class="num"><b>${h(soma(ms, hh))}</b></td><td></td></tr>`; }).join('')}
+    <tr><th colspan="5">Total${fm ? ' · ' + esc(fm) : ' da embarcação'}</th><th class="num">${h(soma(vis, m => m.horas)) || '0h'}</th><th class="num">${h(soma(vis, hh)) || '0h'}</th><th></th></tr></table></div>`;
 }
 // visitante: a mesma tabela, só para leitura
 function telaLeitura() {
@@ -235,12 +237,87 @@ const blocoResponsavel = aberto => `<details class="${aberto ? '' : 'secao'}" ${
     <p class="muted">Informe a chave de acesso (token do GitHub) para editar o mapeamento neste aparelho.</p>
     <button class="btn" onclick="A.configChave()">Liberar edição neste aparelho</button></details>`;
 
+// ---------- ordem e numeração ----------
+const GRIP = '<svg viewBox="0 0 10 16" width="10" height="16" aria-hidden="true"><g fill="currentColor"><circle cx="2" cy="2" r="1.5"/><circle cx="8" cy="2" r="1.5"/><circle cx="2" cy="8" r="1.5"/><circle cx="8" cy="8" r="1.5"/><circle cx="2" cy="14" r="1.5"/><circle cx="8" cy="14" r="1.5"/></g></svg>';
+// código segue a ordem dentro de cada molde: prefixo mais usado no molde (C, V, PF…) + 01, 02… (mesma regra da aba Controle do app)
+function renumerar(molde) {
+  if (molde == null) return;
+  const ms = M.itens.filter(m => m.molde === molde); if (!ms.length) return;
+  const pref = {}; ms.forEach(m => { const p = (String(m.codigo || '').trim().match(/^[A-Za-zÀ-ú]+/) || [''])[0].toUpperCase(); if (p) pref[p] = (pref[p] || 0) + 1; });
+  const p = Object.keys(pref).sort((a, b) => pref[b] - pref[a])[0] || String(molde).normalize('NFD').replace(/[^A-Za-z]/g, '').slice(0, 1).toUpperCase() || 'M';
+  ms.forEach((m, i) => { m.codigo = p + String(i + 1).padStart(2, '0'); });
+}
+// leva um processo para antes/depois de outro; se o outro é de outro molde, ele passa para esse molde
+function moverPara(id, alvoId, depois) {
+  const its = M.itens, antes = JSON.stringify(its);
+  const i = its.findIndex(m => m.id === id); if (i < 0 || id === alvoId) return false;
+  const [m] = its.splice(i, 1); const antigo = m.molde;
+  const j = its.findIndex(x => x.id === alvoId); if (j < 0) { its.splice(i, 0, m); return false; }
+  m.molde = its[j].molde; its.splice(depois ? j + 1 : j, 0, m);
+  renumerar(antigo); if (m.molde !== antigo) renumerar(m.molde);
+  return JSON.stringify(its) !== antes;
+}
+// arrastar pela alça (mouse ou dedo): uma linha azul mostra onde o processo vai entrar
+let arraste = null, renderAdiado = false;
+const limparAlvo = () => document.querySelectorAll('tr.alvo-antes, tr.alvo-depois').forEach(r => r.classList.remove('alvo-antes', 'alvo-depois'));
+function marcarAlvo() {
+  const { tr: linha, y } = arraste;
+  let tr = null, dmin = Infinity; // linha mais próxima do dedo/mouse (vale também em cima do subtotal)
+  linha.closest('table').querySelectorAll('tr[data-id]').forEach(x => { const b = x.getBoundingClientRect(), d = Math.abs(y - (b.top + b.height / 2)); if (d < dmin) { dmin = d; tr = x; } });
+  limparAlvo();
+  if (!tr || tr === linha) { arraste.alvo = null; return; }
+  const r = tr.getBoundingClientRect(); arraste.depois = y > r.top + r.height / 2; arraste.alvo = tr.dataset.id;
+  tr.classList.add(arraste.depois ? 'alvo-depois' : 'alvo-antes');
+}
+function rolarDuranteArraste() { // perto da borda da tela, rola a página
+  if (!arraste) return;
+  const topo = $('.topo').getBoundingClientRect().bottom, m = 60, y = arraste.y, H = window.innerHeight;
+  const v = y < topo + m ? -Math.ceil((topo + m - y) / 4) : y > H - m ? Math.ceil((y - (H - m)) / 4) : 0;
+  if (v) { window.scrollBy(0, v); marcarAlvo(); }
+  requestAnimationFrame(rolarDuranteArraste);
+}
+function soltar(e, cancelou) {
+  if (!arraste || (e && e.pointerId !== arraste.pid)) return;
+  const { tr, id, alvo, depois } = arraste;
+  limparAlvo(); tr.classList.remove('arrastando'); document.body.classList.remove('arrastando');
+  arraste = null;
+  if (!cancelou && alvo && moverPara(id, alvo, depois)) salvar();
+  renderAdiado = false; render();
+}
+$('#app').addEventListener('pointerdown', e => {
+  const al = e.target.closest('.alca'); if (!al || e.button > 0 || arraste) return;
+  e.preventDefault();
+  if (document.activeElement && document.activeElement.matches('input')) document.activeElement.blur(); // grava o campo que estava sendo digitado
+  const tr = al.closest('tr');
+  arraste = { tr, id: tr.dataset.id, pid: e.pointerId, y: e.clientY, alvo: null, depois: false };
+  try { al.setPointerCapture(e.pointerId); } catch { }
+  tr.classList.add('arrastando'); document.body.classList.add('arrastando');
+  requestAnimationFrame(rolarDuranteArraste);
+});
+window.addEventListener('pointermove', e => { if (!arraste || e.pointerId !== arraste.pid) return; e.preventDefault(); arraste.y = e.clientY; marcarAlvo(); }, { passive: false });
+window.addEventListener('pointerup', e => soltar(e, false));
+window.addEventListener('pointercancel', e => soltar(e, true));
+// setas ↑ ↓ com a alça selecionada: troca com o vizinho do mesmo molde
+$('#app').addEventListener('keydown', e => {
+  const al = e.target.closest && e.target.closest('.alca'); if (!al || !['ArrowUp', 'ArrowDown'].includes(e.key)) return;
+  e.preventDefault();
+  const id = al.closest('tr').dataset.id, m = porId(id); if (!m) return;
+  const ids = M.itens.filter(x => x.molde === m.molde).map(x => x.id), i = ids.indexOf(id), d = e.key === 'ArrowUp' ? -1 : 1;
+  if (!ids[i + d]) return;
+  if (moverPara(id, ids[i + d], d > 0)) { salvar(); render(); }
+});
+
 // ---------- ações ----------
 const porId = id => M.itens.find(m => m.id === id);
 const A = {
-  macroCampo(id, k, v) { const m = porId(id); if (!m) return; m[k] = k === 'efetivo' ? (v === '' ? '' : +String(v).replace(',', '.')) : k === 'horas' ? lerHoras(v) : v; salvar(); agendarRender(); },
-  macroNovo() { const its = M.itens; const ult = its[its.length - 1]; its.push({ id: uid(), codigo: '', molde: ult ? ult.molde : '', processo: '', efetivo: '' }); salvar(); render(); },
-  macroDel(id) { if (!confirm('Remover este macro-processo do mapeamento?')) return; M.itens = M.itens.filter(m => m.id !== id); salvar(); render(); },
+  macroCampo(id, k, v) {
+    const m = porId(id); if (!m) return; const antes = m.molde;
+    m[k] = k === 'efetivo' ? (v === '' ? '' : +String(v).replace(',', '.')) : k === 'horas' ? lerHoras(v) : v;
+    if (k === 'molde' && v !== antes) { renumerar(antes); renumerar(v); } // trocou de molde: vai para o fim do outro e os dois grupos se renumeram
+    salvar(); agendarRender();
+  },
+  macroNovo() { const its = M.itens; const ult = its[its.length - 1]; const molde = window._macroMolde || (ult ? ult.molde : ''); its.push({ id: uid(), codigo: '', molde, processo: '', efetivo: '' }); renumerar(molde); salvar(); render(); },
+  macroDel(id) { if (!confirm('Remover este macro-processo do mapeamento?')) return; const mo = (porId(id) || {}).molde; M.itens = M.itens.filter(m => m.id !== id); renumerar(mo); salvar(); render(); },
   cabecalho(k, v) { M[k] = v; salvar(); },
   filtro(v) { window._macroMolde = v; render(); },
   configChave() {

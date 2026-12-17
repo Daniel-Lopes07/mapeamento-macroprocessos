@@ -1,5 +1,5 @@
 // Service worker: rede primeiro, cópia guardada como reserva (abre sem internet). Os dados vêm do GitHub e passam direto.
-const CACHE = 'mapa-v1';
+const CACHE = 'mapa-v2';
 const ARQUIVOS = ['./', './index.html', './styles.css', './app.js', './manifest.webmanifest', './mapeamento-inicial.json',
   './img/logo.png', './img/icon-192.png', './img/icon-512.png'];
 
