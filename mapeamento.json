@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-17T12:43:40.183Z",
+ "atualizadoEm": "2026-12-17T12:43:43.587Z",
  "data": "2026-12-16",
  "autor": "Daniel Madruga Bezerra Cavalcanti Lopes",
  "itens": [
@@ -17,7 +17,7 @@
    "codigo": "C02",
    "molde": "Casco",
    "processo": "Skin-coat",
-   "efetivo": "",
+   "efetivo": 3,
    "horas": null
   },
   {
@@ -25,7 +25,7 @@
    "codigo": "C03",
    "molde": "Casco",
    "processo": "Preparação da infusão",
-   "efetivo": "",
+   "efetivo": 3,
    "horas": null
   },
   {
