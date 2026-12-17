@@ -1,20 +1,12 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-17T13:14:29.502Z",
+ "atualizadoEm": "2026-12-17T14:08:07.822Z",
  "data": "2026-12-16",
  "autor": "Daniel Madruga Bezerra Cavalcanti Lopes",
  "itens": [
   {
-   "id": "9yf7oe4r2s",
-   "codigo": "C01",
-   "molde": "Casco",
-   "processo": "Pintura",
-   "efetivo": 2,
-   "horas": null
-  },
-  {
    "id": "94dke44r2s",
-   "codigo": "C02",
+   "codigo": "C01",
    "molde": "Casco",
    "processo": "Skin-coat (2X450)",
    "efetivo": 3,
@@ -22,7 +14,7 @@
   },
   {
    "id": "nru34y4r2s",
-   "codigo": "C03",
+   "codigo": "C02",
    "molde": "Casco",
    "processo": "Preparação da infusão ",
    "efetivo": 3,
@@ -30,9 +22,17 @@
   },
   {
    "id": "dm51by4r2s",
-   "codigo": "C04",
+   "codigo": "C03",
    "molde": "Casco",
    "processo": "Infusão",
+   "efetivo": 2,
+   "horas": null
+  },
+  {
+   "id": "9yf7oe4r2s",
+   "codigo": "C04",
+   "molde": "Casco",
+   "processo": "Pintura",
    "efetivo": 2,
    "horas": null
   },
